@@ -1,5 +1,5 @@
 /* QKC Engine — офлайн-кэш для docs и playground */
-var CACHE = 'qkc-engine-v2';
+var CACHE = 'qkc-engine-v3';
 var CORE = ['./', './index.html', './manifest.webmanifest', './assets/favicon.png', './assets/icon-192.png',
             './new-year.js', './new-year.css'
 ];
