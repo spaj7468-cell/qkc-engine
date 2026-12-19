@@ -1,6 +1,8 @@
 /* QKC Engine — офлайн-кэш для docs и playground */
-var CACHE = 'qkc-engine-v1';
-var CORE = ['./', './index.html', './manifest.webmanifest', './assets/favicon.png', './assets/icon-192.png'];
+var CACHE = 'qkc-engine-v2';
+var CORE = ['./', './index.html', './manifest.webmanifest', './assets/favicon.png', './assets/icon-192.png',
+            './new-year.js', './new-year.css'
+];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(CORE).catch(function(){}); }).then(function () { return self.skipWaiting(); }));
 });
